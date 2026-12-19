@@ -64,6 +64,7 @@ quality-of-life feature.
   display + icon styling, monster HP bars, atlas tracking, loot-value pricing/league, monster-mod
   rules, auto-flask tuning). Served same-origin only; setting/navigation writes are loopback-gated.
   Read endpoints: `GET /state`, `/entities`, `/landmarks`, `/api/icons`.
+  The Appearance tab stores dashboard theme, accent, text size and layout in the current browser only.
 
 ## Download (no build required)
 
